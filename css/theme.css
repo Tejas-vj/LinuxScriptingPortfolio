@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+/* THEME: Minimal - black, white and one vermilion accent */
+:root{--bg:#FFFFFF;--surface:#FFFFFF;--text:#0A0A0A;--muted:#52525B;--line:#E4E4E7;--accent:#C2290A;--accent2:#0A0A0A;--mint:#C2290A;--code:#F4F4F5;--shadow:none}
+[data-theme="dark"]{--bg:#0A0A0A;--surface:#0A0A0A;--text:#FAFAFA;--muted:#A1A1AA;--line:#27272A;--accent:#FF6B4A;--accent2:#FAFAFA;--mint:#FF6B4A;--code:#18181B;--shadow:none}
+body{font-family:"Manrope",system-ui,sans-serif}
+h1,h2,h3,h4,.logo,.button,.eyebrow{font-family:"Manrope",system-ui,sans-serif}
+.logo{font-weight:800;letter-spacing:-.02em}
+.hero h1{font-weight:800;letter-spacing:-.04em;line-height:1.04}
+.hero h1 em{background:none;color:var(--accent);font-style:normal;-webkit-text-fill-color:var(--accent)}
+.hero::before{display:none}
+.eyebrow{background:none;padding:0;color:var(--accent);letter-spacing:.2em;font-size:12px}
+.section h2{font-weight:800;font-size:clamp(32px,4.6vw,52px);letter-spacing:-.04em}
+.section h2::after{width:48px;height:4px;border-radius:0;background:var(--accent);animation:none}
+.card{border-radius:0;border:0;border-top:2px solid var(--text);background:transparent;box-shadow:none;padding:20px 4px 22px}
+.card:not(:hover){animation:none}
+.card::before{display:none}
+.card.kv{border:1px solid var(--line);border-top:2px solid var(--text);padding:22px}
+.card h3{color:var(--text);font-weight:800;letter-spacing:-.02em}
+.card h4{color:var(--text);font-weight:700}
+.chip{animation:none;background:none;padding:0;border-radius:0;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.about-grid .card small{color:var(--accent);letter-spacing:.16em}
+.button{background:var(--text);color:var(--bg);border-radius:0;font-weight:700}
+.terminal{background:#0A0A0A;border:1px solid #27272A;border-radius:6px;box-shadow:none}
+.t-bar{background:#18181B}
+.t-body .p{color:#FF6B4A}.cursor{background:#FF6B4A}
+.pill-list li{border-radius:0;border:1px solid var(--text);background:transparent}
+.search,.icon-btn{border-radius:0}
+#scroll-bar{background:var(--accent);height:2px}
+#to-top{border-radius:0;background:var(--text);color:var(--bg);box-shadow:none}
+.navbar a.active{color:var(--accent)}
