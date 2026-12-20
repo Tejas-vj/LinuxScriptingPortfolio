@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linux and Scripting Language Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a class="logo" href="#home">my<span>.</span>portfolio</a>
+    <ul id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#outcomes">Outcomes</a></li>
+      <li><a href="#linux">Linux</a></li>
+      <li><a href="#python">Python</a></li>
+      <li><a href="#project">Project</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button>
+      <button class="icon-btn" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div>
+    <span class="eyebrow">LINUX AND SCRIPTING LANGUAGE</span>
+    <h1>Hi, I'm <em>TEJAS V JAVALI</em>.<br>Learning to automate with Linux &amp; Python.</h1>
+    <p>My course portfolio: commands I have practised, Python programs I have written, and the group project our team built.</p>
+    <a class="button" href="#about">Explore Portfolio</a>
+    <a class="button ghost" href="#project">Group Project</a>
+  </div>
+  <div class="terminal mono">
+    <div class="t-bar"><i></i><i></i><i></i></div>
+    <div class="t-body">
+      <div><span class="p">student@ubuntu:~$</span> whoami</div>
+      <div class="o">TEJAS V JAVALI</div>
+      <div><span class="p">student@ubuntu:~$</span> cat goals.txt</div>
+      <div class="o">Master the Linux command line</div>
+      <div class="o">Automate tasks with Python</div>
+      <div class="o">Ship projects with Git</div>
+      <div><span class="p">student@ubuntu:~$</span> <span class="cursor"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>1. About Me</h2>
+  <p class="lead">Student and course details.</p>
+  <div class="about-grid">
+    <div class="card reveal"><small>Name</small><p>TEJAS V JAVALI</p></div>
+    <div class="card reveal"><small>USN</small><p>01FE26BEC019</p></div>
+    <div class="card reveal"><small>Roll Number</small><p>1515</p></div>
+    <div class="card reveal"><small>Division</small><p>O</p></div>
+    <div class="card reveal"><small>Team</small><p>Team 12</p></div>
+    <div class="card reveal"><small>Course</small><p>Linux and Scripting Language (26EECF102)</p></div>
+  </div>
+</section>
+
+<section class="section" id="outcomes">
+  <h2>2. Course Outcomes</h2>
+  <p class="lead">Course outcomes from the lesson plan.</p>
+  <div class="grid">
+    <div class="card reveal"><span class="chip">CO1</span><p>Discuss the Linux operating environment, file system, commands, permissions, processes, package management, networking and development tools used in engineering applications.</p></div>
+    <div class="card reveal"><span class="chip">CO2</span><p>Apply Python programming concepts including control structures, collections, functions, modules, file handling, exception handling and command-line arguments to solve basic engineering problems.</p></div>
+    <div class="card reveal"><span class="chip">CO3</span><p>Apply Linux, Python, shell scripting, Git and automation tools to perform basic engineering project workflows including execution, testing, data processing and documentation.</p></div>
+  </div>
+
+  <h3 class="sub">Chapter-wise Learning</h3>
+  <div class="grid">
+    <article class="card reveal"><span class="chip">Chapter 1</span><h4>Linux Environment for Engineering Projects</h4><p>Linux, open-source software, distributions and Linux in engineering projects.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 2</span><h4>Linux File System, Commands and Project Organization</h4><p>File-system hierarchy, files and directories, navigation, file operations.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 3</span><h4>Users, Permissions, Processes and Environment</h4><p>Users and groups, ownership, permissions, sudo, processes, environment variables.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 4</span><h4>Searching, Text Processing and Log Analysis</h4><p>find, grep, pipes, redirection, sort, uniq, wc, cut, tr, awk, sed, logs.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 5</span><h4>Software Installation and Development Tools</h4><p>Package management, Python packages, virtual environments, dev tools.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 6</span><h4>Git, Build Tools, Networking and Shell Automation</h4><p>Git workflows, build tools, networking, SSH, SCP, shell automation.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 7</span><h4>Python Environment and Programming Basics</h4><p>Program structure, variables, data types, operators, input and output.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 8</span><h4>Decision-Making and Looping</h4><p>if-elif-else, for and while loops, range, break and continue.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 9</span><h4>Strings and Data Collections</h4><p>Strings, indexing, slicing, lists, tuples, sets and dictionaries.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 10</span><h4>Functions, Modules and Program Organisation</h4><p>Defining and calling functions, arguments, return values, modules.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 11</span><h4>File and Data Handling</h4><p>Reading and writing files, text data and structured data files.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 12</span><h4>Exceptions, Debugging and Command-Line Programs</h4><p>Exception handling, debugging, input validation, command-line arguments.</p></article>
+    <article class="card reveal"><span class="chip">Chapter 13</span><h4>Python Automation and Linux Integration</h4><p>Automation, file and directory operations, running Linux commands, Linux + Python + Git.</p></article>
+  </div>
+</section>
+
+<section class="section" id="linux">
+  <h2>3. Linux Commands</h2>
+  <p class="lead">Commands learnt in the course, with their purpose and usage. Try the search box.</p>
+  <input class="search" id="cmdSearch" type="search" placeholder="Search a command, e.g. grep, permissions, files...">
+  <div class="grid" id="cmdGrid">
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>pwd</h3><p><b>Purpose:</b> Prints the current working directory.</p><p><b>Usage:</b> <code>pwd</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>ls</h3><p><b>Purpose:</b> Lists files and folders in the current directory.</p><p><b>Usage:</b> <code>ls</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>ls -l</h3><p><b>Purpose:</b> Long listing with permissions, owner, size and date.</p><p><b>Usage:</b> <code>ls -l</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>ls -a</h3><p><b>Purpose:</b> Also shows hidden files.</p><p><b>Usage:</b> <code>ls -a</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>cd</h3><p><b>Purpose:</b> Changes directory. <code>cd ..</code> goes up one level, <code>cd</code> alone goes home, <code>cd -</code> returns to the previous folder.</p><p><b>Usage:</b> <code>cd project</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>mkdir</h3><p><b>Purpose:</b> Creates a new directory.</p><p><b>Usage:</b> <code>mkdir project</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>rmdir</h3><p><b>Purpose:</b> Removes an empty directory.</p><p><b>Usage:</b> <code>rmdir project</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Navigation</span><h3>rm -r</h3><p><b>Purpose:</b> Removes a directory with everything inside it.</p><p><b>Usage:</b> <code>rm -r test</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>touch</h3><p><b>Purpose:</b> Creates an empty file.</p><p><b>Usage:</b> <code>touch file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>cp</h3><p><b>Purpose:</b> Copies a file.</p><p><b>Usage:</b> <code>cp a.txt b.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>cp -r</h3><p><b>Purpose:</b> Copies a directory and its contents.</p><p><b>Usage:</b> <code>cp -r dir1 dir2</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>mv</h3><p><b>Purpose:</b> Moves or renames a file or directory.</p><p><b>Usage:</b> <code>mv old.txt new.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>rm</h3><p><b>Purpose:</b> Removes a file.</p><p><b>Usage:</b> <code>rm file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>cat</h3><p><b>Purpose:</b> Displays the whole content of a file.</p><p><b>Usage:</b> <code>cat file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>head</h3><p><b>Purpose:</b> Shows the first lines of a file.</p><p><b>Usage:</b> <code>head file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>tail</h3><p><b>Purpose:</b> Shows the last lines of a file.</p><p><b>Usage:</b> <code>tail file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Files</span><h3>less</h3><p><b>Purpose:</b> Views a file page by page.</p><p><b>Usage:</b> <code>less file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Search &amp; Text</span><h3>find</h3><p><b>Purpose:</b> Searches for files across directories.</p><p><b>Usage:</b> <code>find . -name "file.txt"</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Search &amp; Text</span><h3>grep</h3><p><b>Purpose:</b> Searches for matching text inside a file. <code>-n</code> shows line numbers, <code>-v</code> inverts the match.</p><p><b>Usage:</b> <code>grep -n "error" log.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Search &amp; Text</span><h3>sort</h3><p><b>Purpose:</b> Sorts lines of text in ascending order.</p><p><b>Usage:</b> <code>sort names.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Search &amp; Text</span><h3>uniq</h3><p><b>Purpose:</b> Removes repeated lines (used after sort).</p><p><b>Usage:</b> <code>sort items.txt | uniq</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Search &amp; Text</span><h3>tr</h3><p><b>Purpose:</b> Translates characters, for example lowercase to uppercase.</p><p><b>Usage:</b> <code>echo "hello" | tr 'a-z' 'A-Z'</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Search &amp; Text</span><h3>wc</h3><p><b>Purpose:</b> Counts lines (<code>-l</code>), words (<code>-w</code>) and bytes (<code>-c</code>).</p><p><b>Usage:</b> <code>wc -l file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Output</span><h3>echo</h3><p><b>Purpose:</b> Displays text or the value of a variable.</p><p><b>Usage:</b> <code>echo "Hello"</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Output</span><h3>clear</h3><p><b>Purpose:</b> Clears the terminal screen.</p><p><b>Usage:</b> <code>clear</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>whoami</h3><p><b>Purpose:</b> Shows the current username.</p><p><b>Usage:</b> <code>whoami</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>id</h3><p><b>Purpose:</b> Shows user and group IDs.</p><p><b>Usage:</b> <code>id</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>who</h3><p><b>Purpose:</b> Shows the users currently logged in.</p><p><b>Usage:</b> <code>who</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>w</h3><p><b>Purpose:</b> Shows logged-in users and what they are doing.</p><p><b>Usage:</b> <code>w</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>hostname</h3><p><b>Purpose:</b> Shows the system hostname.</p><p><b>Usage:</b> <code>hostname</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>uname</h3><p><b>Purpose:</b> Shows the operating system name.</p><p><b>Usage:</b> <code>uname</code></p></article>
+    <article class="card cmd reveal"><span class="chip">System Info</span><h3>uname -a</h3><p><b>Purpose:</b> Shows detailed system information.</p><p><b>Usage:</b> <code>uname -a</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Permissions</span><h3>chmod</h3><p><b>Purpose:</b> Changes file permissions. Symbolic: u/g/o/a with +/- and r/w/x. Numeric: r=4, w=2, x=1.</p><p><b>Usage:</b> <code>chmod 755 script.sh</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Permissions</span><h3>chown</h3><p><b>Purpose:</b> Changes the owner of a file.</p><p><b>Usage:</b> <code>sudo chown student file.txt</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Processes</span><h3>ps</h3><p><b>Purpose:</b> Shows the running processes.</p><p><b>Usage:</b> <code>ps</code></p></article>
+    <article class="card cmd reveal"><span class="chip">Processes</span><h3>sleep</h3><p><b>Purpose:</b> Pauses for a number of seconds.</p><p><b>Usage:</b> <code>sleep 10</code></p></article>
+  </div>
+</section>
+
+<section class="section" id="python">
+  <h2>4. Python Concepts</h2>
+  <p class="lead">Python is used for problem-solving, data processing and automation.</p>
+  <div class="grid">
+
+    <article class="card reveal"><h3>Variables and Data Types</h3><p>Variables store integers, floats and strings.</p>
+<pre><code>name = "Student"
+age = 20
+marks = 85.5
+print(name)
+print(age)
+print(marks)</code></pre>
+<pre class="out"><code>Student
+20
+85.5</code></pre></article>
+
+    <article class="card reveal"><h3>Input and Output</h3><p>Takes input from the user and displays output.</p>
+<pre><code>name = input("Enter your name: ")
+print("Welcome", name)</code></pre>
+<pre class="out"><code>Enter your name: Ravi
+Welcome Ravi</code></pre></article>
+
+    <article class="card reveal"><h3>Operators</h3><p>Operators perform arithmetic calculations.</p>
+<pre><code>a = 10
+b = 5
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)</code></pre>
+<pre class="out"><code>15
+5
+50
+2.0</code></pre></article>
+
+    <article class="card reveal"><h3>Decision Making</h3><p>Uses if and else.</p>
+<pre><code>marks = 75
+if marks &gt;= 40:
+    print("Pass")
+else:
+    print("Fail")</code></pre>
+<pre class="out"><code>Pass</code></pre></article>
+
+    <article class="card reveal"><h3>if-elif-else</h3><p>Checks several conditions one by one and runs the first one that is true.</p>
+<pre><code>marks = 82
+if marks &gt;= 90:
+    grade = "A+"
+elif marks &gt;= 75:
+    grade = "A"
+elif marks &gt;= 60:
+    grade = "B"
+else:
+    grade = "Fail"
+print("Grade:", grade)</code></pre>
+<pre class="out"><code>Grade: A</code></pre></article>
+
+    <article class="card reveal"><h3>if-else: Even or Odd</h3><p>Runs one block if the condition is true and another if it is false.</p>
+<pre><code>n = 7
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")</code></pre>
+<pre class="out"><code>Odd</code></pre></article>
+
+    <article class="card reveal"><h3>for Loop</h3><p>Repeats a block a known number of times.</p>
+<pre><code>for i in range(1, 6):
+    print(i)</code></pre>
+<pre class="out"><code>1
+2
+3
+4
+5</code></pre></article>
+
+    <article class="card reveal"><h3>while Loop: PIN Check</h3><p>Repeats while a condition stays true. Useful when the number of repeats is not known.</p>
+<pre><code>correct_pin = "1234"
+pin = input("Enter PIN: ")
+while pin != correct_pin:
+    print("Wrong PIN")
+    pin = input("Enter PIN: ")
+print("Access granted")</code></pre>
+<pre class="out"><code>Enter PIN: 1111
+Wrong PIN
+Enter PIN: 1234
+Access granted</code></pre></article>
+
+    <article class="card reveal"><h3>Prime Numbers up to a Limit</h3><p>Takes a limit from the user, prints the primes from 2 to the limit and counts them.</p>
+<pre><code>limit = int(input("Enter the limit: "))
+count = 0
+for num in range(2, limit + 1):
+    is_prime = True
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            is_prime = False
+            break
+    if is_prime:
+        print(num, end=" ")
+        count += 1
+print("\nTotal prime numbers:", count)</code></pre>
+<pre class="out"><code>Enter the limit: 20
+2 3 5 7 11 13 17 19
+Total prime numbers: 8</code></pre></article>
+
+    <article class="card reveal"><h3>Strings</h3><p>Stores and manipulates text.</p>
+<pre><code>text = "Linux"
+print(text.upper())
+print(text.lower())
+print(len(text))</code></pre>
+<pre class="out"><code>LINUX
+linux
+5</code></pre></article>
+
+    <article class="card reveal"><h3>Lists</h3><p>Stores multiple values in one variable.</p>
+<pre><code>marks = [80, 75, 90]
+print(marks)
+print(max(marks))</code></pre>
+<pre class="out"><code>[80, 75, 90]
+90</code></pre></article>
+
+    <article class="card reveal"><h3>Tuples and Sets</h3><p>A tuple cannot be changed; a set keeps only unique values.</p>
+<pre><code>point = (10, 20)
+print(point[0])
+unique = set([1, 2, 2, 3, 3])
+print(unique)</code></pre>
+<pre class="out"><code>10
+{1, 2, 3}</code></pre></article>
+
+    <article class="card reveal"><h3>Dictionaries</h3><p>Stores data as key-value pairs.</p>
+<pre><code>student = {
+    "name": "Ravi",
+    "marks": 85
+}
+print(student["name"])
+print(student["marks"])</code></pre>
+<pre class="out"><code>Ravi
+85</code></pre></article>
+
+    <article class="card reveal"><h3>Functions</h3><p>Functions help reuse code.</p>
+<pre><code>def add(a, b):
+    return a + b
+
+result = add(10, 20)
+print(result)</code></pre>
+<pre class="out"><code>30</code></pre></article>
+
+    <article class="card reveal"><h3>File Handling</h3><p>Reads and writes data in files.</p>
+<pre><code>with open("data.txt", "w") as file:
+    file.write("Hello Students")
+
+with open("data.txt", "r") as file:
+    print(file.read())</code></pre>
+<pre class="out"><code>Hello Students</code></pre></article>
+
+    <article class="card reveal"><h3>Exception Handling</h3><p>Handles errors using try and except.</p>
+<pre><code>try:
+    a = 10
+    b = 0
+    print(a / b)
+except ZeroDivisionError:
+    print("Cannot divide by zero")</code></pre>
+<pre class="out"><code>Cannot divide by zero</code></pre></article>
+
+    <article class="card reveal"><h3>Python and Linux</h3><p>Python can interact with the operating system.</p>
+<pre><code>import os
+
+print(os.getcwd())
+print(os.listdir("."))</code></pre>
+<p>Prints the current directory and its contents.</p></article>
+
+    <article class="card reveal"><h3>Python Commands in Linux</h3><p>Commands used to create, run and manage Python programs from the terminal.</p>
+<pre><code>python3 --version          # check the installed version
+python3                    # open the interactive interpreter
+nano program.py            # create or edit a Python file
+python3 program.py         # run a Python file
+python3 -c "print('Hello Linux')"   # run one statement
+python3 -m http.server     # run a built-in module (local web server)</code></pre></article>
+
+  </div>
+</section>
+
+<section class="section" id="project">
+  <h2>5. Group Project: Team 12</h2>
+  <p class="lead"><b>Linux-Based Python Project for Calculating Daily Average Temperature from ESP32 Records</b></p>
+
+  <h3 class="sub">Overview</h3>
+  <div class="card kv reveal">
+    <p><b>Group Members:</b> Tejas Javali (01FE26BEC019) &bull; Pratham Sogali (01FE26BEC041) &bull; Sudheer Alabal (01FE26BEC021) &bull; Prajwal Kolambi (01FE26BEC142)</p>
+    <p><b>Problem Statement:</b> An ESP32 records temperature readings many times a day. Working out the daily average by hand from so many records is slow and error-prone. This project automates the job on Linux using Python.</p>
+    <p><b>Objectives:</b> Read ESP32 temperature records from CSV files; remove invalid readings; calculate the daily average, minimum and maximum; save the results and a summary report; log every run; automate setup and execution with shell scripts; manage the work with Git and GitHub.</p>
+    <p><b>Workflow:</b> ESP32 records &rarr; data/input &rarr; read and validate &rarr; daily average &rarr; results/ &rarr; logs/</p>
+    <p><b>Data used:</b> EDIT THIS LINE: say whether you used real ESP32 readings or simulated sample data.</p>
+  </div>
+
+  <h3 class="sub">Project Structure and Directory Organisation</h3>
+  <pre class="tree reveal"><code>Project_Name/
+├── README.md
+├── docs/
+│   ├── project_documentation.docx
+│   ├── requirements.docx
+│   └── user_manual.pdf
+├── data/
+│   ├── input/
+│   └── processed/
+├── src/
+│   ├── main.py
+│   └── modules/
+├── scripts/
+│   ├── run.sh
+│   └── install.sh
+├── config/
+│   └── settings.conf
+├── logs/
+│   └── execution.log
+├── tests/
+│   └── test_main.py
+└── results/
+    ├── output/
+    └── reports/</code></pre>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Folder / File</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><code>README.md</code></td><td>Introduces the project and explains how to install and run it.</td></tr>
+        <tr><td><code>docs/</code></td><td>Project documentation, requirements and the user manual.</td></tr>
+        <tr><td><code>data/input/</code></td><td>Raw ESP32 temperature records (CSV files) that the program reads.</td></tr>
+        <tr><td><code>data/processed/</code></td><td>Cleaned records produced after validation.</td></tr>
+        <tr><td><code>src/</code></td><td>Python source code. <code>main.py</code> is the entry point.</td></tr>
+        <tr><td><code>src/modules/</code></td><td>Reusable modules: data reader, calculator and report writer.</td></tr>
+        <tr><td><code>scripts/</code></td><td><code>install.sh</code> prepares the setup and <code>run.sh</code> runs the project.</td></tr>
+        <tr><td><code>config/</code></td><td>Settings kept outside the code (<code>settings.conf</code>).</td></tr>
+        <tr><td><code>logs/</code></td><td>Execution log (<code>execution.log</code>) for debugging.</td></tr>
+        <tr><td><code>tests/</code></td><td>Unit tests (<code>test_main.py</code>) for the calculation.</td></tr>
+        <tr><td><code>results/output/</code></td><td>Daily average results (<code>daily_average.csv</code>).</td></tr>
+        <tr><td><code>results/reports/</code></td><td>Summary report (<code>summary_report.txt</code>).</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="sub">Linux Commands Used in the Project</h3>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Command</th><th>Where and why it was used</th></tr></thead>
+      <tbody>
+        <tr><td><code>mkdir -p</code></td><td>Created all project folders in one command.</td></tr>
+        <tr><td><code>touch</code></td><td>Created the empty source, script, config and log files.</td></tr>
+        <tr><td><code>cd</code>, <code>ls</code>, <code>pwd</code>, <code>tree</code></td><td>Moved around and checked the project structure.</td></tr>
+        <tr><td><code>nano</code></td><td>Edited code, scripts and <code>settings.conf</code> in the terminal.</td></tr>
+        <tr><td><code>chmod +x</code></td><td>Made <code>install.sh</code> and <code>run.sh</code> executable.</td></tr>
+        <tr><td><code>bash scripts/run.sh</code></td><td>Ran the program through the shell script.</td></tr>
+        <tr><td><code>python3</code></td><td>Ran the program, the sample data generator and the unit tests.</td></tr>
+        <tr><td><code>cat</code></td><td>Displayed <code>daily_average.csv</code> and <code>summary_report.txt</code>.</td></tr>
+        <tr><td><code>tail -n 5</code></td><td>Viewed the last lines of <code>logs/execution.log</code>.</td></tr>
+        <tr><td><code>grep</code></td><td>Searched the log for warnings, e.g. <code>grep "WARNING" logs/execution.log</code>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Keep only the commands your group really used.</p>
+
+  <h3 class="sub">Git Repository and Version Control</h3>
+  <div class="card kv reveal">
+    <p><b>Repository URL:</b> <a href="https://github.com/Tejas-vj/esp32-daily-average-temperature">https://github.com/Tejas-vj/esp32-daily-average-temperature</a></p>
+    <p><b>Main branch:</b> main</p>
+    <p><b>Collaborators:</b> All 4 group members</p>
+    <p><b>Git commands used:</b> <code>git config</code>, <code>git clone</code>, <code>git status</code>, <code>git pull</code>, <code>git add</code>, <code>git commit</code>, <code>git push</code>, <code>git log</code></p>
+    <p><b>My version-control activity:</b> EDIT THIS LINE: describe your own commits and what each contained.</p>
+  </div>
+  <h3 class="sub">Team Work Split</h3>
+  <div class="table-wrap reveal">
+    <table>
+      <thead><tr><th>Member</th><th>Files</th></tr></thead>
+      <tbody>
+        <tr><td>Tejas Javali</td><td>Folder structure, <code>config/settings.conf</code>, <code>src/modules/data_reader.py</code>, <code>scripts/generate_sample_data.py</code></td></tr>
+        <tr><td>Pratham Sogali</td><td><code>src/modules/calculator.py</code>, <code>tests/test_main.py</code></td></tr>
+        <tr><td>Sudheer Alabal</td><td><code>src/modules/report_writer.py</code>, <code>src/main.py</code></td></tr>
+        <tr><td>Prajwal Kolambi</td><td><code>scripts/install.sh</code>, <code>scripts/run.sh</code>, <code>README.md</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Replace the log below with your real <code>git log --oneline</code> output.</p>
+  <pre class="reveal"><code>$ git log --oneline
+a1b2c3d Update README with usage and team details
+e4f5a6b Add install and run scripts
+c7d8e9f Add main program with logging
+f0a1b2c Add unit tests for daily average</code></pre>
+
+  <h3 class="sub">Other Tools and Concepts Used</h3>
+  <ul class="pill-list reveal">
+    <li>Ubuntu (WSL)</li>
+    <li>Python 3</li>
+    <li>Bash shell scripting</li>
+    <li>Git &amp; GitHub</li>
+    <li>nano editor</li>
+    <li>ESP32 (data source)</li>
+    <li>CSV file handling</li>
+    <li>Logging</li>
+    <li>unittest</li>
+  </ul>
+
+  <h3 class="sub">Output / Result</h3>
+  <div class="card reveal">
+    <p>The program writes <code>daily_average.csv</code>, a summary report and a log of every run. Add your screenshots below.</p>
+    <img class="shot" src="screenshots/run-output.png" alt="Program output" onerror="this.style.display='none'">
+    <img class="shot" src="screenshots/report.png" alt="Summary report" onerror="this.style.display='none'">
+  </div>
+
+  <h3 class="sub">My Individual Contribution</h3>
+  <div class="card reveal">
+    <p>EDIT THIS: write in your own words what you built or did, and which files and commits are yours.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Linux and Scripting Language &middot; Team 12 &middot; <span id="year"></span> &middot; TEJAS V JAVALI</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
