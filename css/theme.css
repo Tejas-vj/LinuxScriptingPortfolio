@@ -28,3 +28,6 @@ h1,h2,h3,h4,.logo,.button,.eyebrow{font-family:"Manrope",system-ui,sans-serif}
 #scroll-bar{background:var(--accent);height:2px}
 #to-top{border-radius:0;background:var(--text);color:var(--bg);box-shadow:none}
 .navbar a.active{color:var(--accent)}
+
+/* go-to-top button: bottom right */
+#to-top{left:auto;right:24px;bottom:24px}
