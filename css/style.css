@@ -92,3 +92,18 @@ footer{text-align:center;padding:30px 20px;color:var(--muted);border-top:1px sol
   #navLinks.active{display:flex}
 }
 @media(min-width:861px) and (max-width:1050px){.grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ---- extra interactions ---- */
+.card,.terminal,.pill-list li,.button{position:relative}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%)}
+.card:hover::after{opacity:1}
+.card.tilting{transition:transform .08s linear,border-color .25s,box-shadow .25s;will-change:transform}
+.card:hover{border-color:var(--accent)}
+.pill-list li{transition:transform .2s,border-color .2s}
+.pill-list li:hover{transform:translateY(-3px) scale(1.04);border-color:var(--accent)}
+.button:hover{transform:translateY(-3px)}
+.shot{transition:transform .3s}
+.shot:hover{transform:scale(1.02)}
+#scroll-bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .1s linear}
+.navbar a.active{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.card.tilting,.pill-list li,.button,.shot{transition:none}#scroll-bar{display:none}}
