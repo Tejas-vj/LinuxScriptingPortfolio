@@ -118,3 +118,73 @@ if ("IntersectionObserver" in window) {
     });
   });
 })();
+
+/* ---- go to top (magnetic) ---- */
+(function () {
+  var btn = document.createElement("button");
+  btn.id = "to-top";
+  btn.type = "button";
+  btn.setAttribute("aria-label", "Go to top");
+  btn.textContent = "\u2191";
+  document.body.appendChild(btn);
+
+  function toggle() { btn.classList.toggle("show", window.scrollY > 400); }
+  window.addEventListener("scroll", toggle, { passive: true });
+  toggle();
+
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  btn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
+
+  if (reduce || window.matchMedia("(hover: none)").matches) return;
+  var strength = 0.35, range = 90;
+  document.addEventListener("mousemove", function (e) {
+    var r = btn.getBoundingClientRect();
+    var cx = r.left + r.width / 2 - (parseFloat(btn.style.getPropertyValue("--tx")) || 0);
+    var cy = r.top + r.height / 2 - (parseFloat(btn.style.getPropertyValue("--ty")) || 0);
+    var dx = e.clientX - cx, dy = e.clientY - cy;
+    if (Math.hypot(dx, dy) < range) {
+      btn.style.setProperty("--tx", dx * strength + "px");
+      btn.style.setProperty("--ty", dy * strength + "px");
+    } else {
+      btn.style.setProperty("--tx", "0px");
+      btn.style.setProperty("--ty", "0px");
+    }
+  });
+})();
+
+/* ---- go to top (magnetic) ---- */
+(function () {
+  var btn = document.createElement("button");
+  btn.id = "to-top";
+  btn.type = "button";
+  btn.setAttribute("aria-label", "Go to top");
+  btn.textContent = "\u2191";
+  document.body.appendChild(btn);
+
+  function toggle() { btn.classList.toggle("show", window.scrollY > 400); }
+  window.addEventListener("scroll", toggle, { passive: true });
+  toggle();
+
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  btn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  });
+
+  if (reduce || window.matchMedia("(hover: none)").matches) return;
+  var strength = 0.35, range = 90;
+  document.addEventListener("mousemove", function (e) {
+    var r = btn.getBoundingClientRect();
+    var cx = r.left + r.width / 2 - (parseFloat(btn.style.getPropertyValue("--tx")) || 0);
+    var cy = r.top + r.height / 2 - (parseFloat(btn.style.getPropertyValue("--ty")) || 0);
+    var dx = e.clientX - cx, dy = e.clientY - cy;
+    if (Math.hypot(dx, dy) < range) {
+      btn.style.setProperty("--tx", dx * strength + "px");
+      btn.style.setProperty("--ty", dy * strength + "px");
+    } else {
+      btn.style.setProperty("--tx", "0px");
+      btn.style.setProperty("--ty", "0px");
+    }
+  });
+})();
